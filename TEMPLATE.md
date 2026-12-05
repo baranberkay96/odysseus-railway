@@ -1,10 +1,10 @@
-# Odysseus v1 Private AI Workspace: Railway template spec
+# Odysseus Private AI Workspace: Railway template spec
 
 ## Listing
 
 | Field | Value |
 |---|---|
-| Name | **Odysseus v1 Private AI Workspace** (upstream `APP_VERSION = "1.0.3"`) |
+| Name | **Odysseus Private AI Workspace** (upstream `APP_VERSION = "1.0.3"`) |
 | Description | Self-hosted AI workspace with web search, vector memory and alerts. (67 chars) |
 | Category | AI/ML |
 | Tags | odysseus, ai-workspace, ai-agents, llm, ollama, searxng, chromadb, ntfy, self-hosted, rag |

@@ -1,5 +1,5 @@
 {
-  "name": "Odysseus v1 Private AI Workspace",
+  "name": "Odysseus Private AI Workspace",
   "description": "Self-hosted AI workspace with web search, vector memory and alerts.",
   "category": "AI/ML",
   "tags": [
@@ -434,5 +434,6 @@
       }
     }
   },
-  "buckets": []
+  "buckets": [],
+  "idSeed": "Odysseus v1 Private AI Workspace"
 }
